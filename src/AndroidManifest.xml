@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.vandehos.muse4akun"
+    android:versionCode="26"
+    android:versionName="0.26-beta">
+
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="Multi Akun AI Agen"
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="false"
+        android:allowBackup="false"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity android:name=".MainActivity" android:exported="true"
+            android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".GreedActivity" android:exported="false"
+            android:process=":greed" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.greed"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".SibroActivity" android:exported="false"
+            android:process=":sibro" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.sibro"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".EtherActivity" android:exported="false"
+            android:process=":ether" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.ether"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun4Activity" android:exported="false"
+            android:process=":akun4" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun4"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name=".Akun5Activity" android:exported="false"
+            android:process=":akun5" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun5"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun6Activity" android:exported="false"
+            android:process=":akun6" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun6"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun7Activity" android:exported="false"
+            android:process=":akun7" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun7"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun8Activity" android:exported="false"
+            android:process=":akun8" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun8"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun9Activity" android:exported="false"
+            android:process=":akun9" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun9"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun10Activity" android:exported="false"
+            android:process=":akun10" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun10"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun11Activity" android:exported="false"
+            android:process=":akun11" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun11"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun12Activity" android:exported="false"
+            android:process=":akun12" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun12"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun13Activity" android:exported="false"
+            android:process=":akun13" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun13"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun14Activity" android:exported="false"
+            android:process=":akun14" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun14"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun15Activity" android:exported="false"
+            android:process=":akun15" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun15"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun16Activity" android:exported="false"
+            android:process=":akun16" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun16"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun17Activity" android:exported="false"
+            android:process=":akun17" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun17"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun18Activity" android:exported="false"
+            android:process=":akun18" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun18"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun19Activity" android:exported="false"
+            android:process=":akun19" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun19"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".Akun20Activity" android:exported="false"
+            android:process=":akun20" android:launchMode="singleTask"
+            android:taskAffinity="com.vandehos.muse4akun.akun20"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+    </application>
+</manifest>
